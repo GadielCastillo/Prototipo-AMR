@@ -1,5 +1,5 @@
 # Prototipo-AMR
-Prototipo AMR transportador de multifuncionales, en es desarrollado para los equipos NANO de marca SHARP
+Prototipo AMR transportador de multifuncionales, es desarrollado para equipos NANO de marca SHARP o equipos de mismas dimensiones y peso
 
 Es un proyecto escolar de Maestría en Robótica y Automatización, se llevó a cabo el reporte completo de la problemática y cálculos en base a la problemática interna que conlleva el traslado de equipos en la empresa MOSA.
 
