@@ -1,2 +1,11 @@
 # Prototipo-AMR
-Prototipo AMR de MOSA
+Prototipo AMR transportador de multifuncionales, en es desarrollado para los equipos NANO de marca SHARP
+
+Es un proyecto escolar de Maestría en Robótica y Automatización, se llevó a cabo el reporte completo de la problemática y cálculos en base a la problemática interna que conlleva el traslado de equipos en la empresa MOSA.
+
+Aquí se subirá los siguiente:
+- Bocetos 2D con sus medidas y su simulación 3D de cada parte del AMR por separado desarrollado en ONSHAPE
+- Simulación de su electrónica y parte de su código desarrollado en TINKERCAD
+- Cálculos desarrollados en MATLAB para la elavoracion del AMR
+
+El prototipo presentado es un modelo que aún se encuentra en desarrollo, por lo que aún se requieren de diferentes componentes para completarlo, agradezco de su atención!
